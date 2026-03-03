@@ -1,0 +1,13 @@
+﻿src/components/Modal.tsx(2,1): error TS6133: 'Button' is declared but its value is never read.
+src/components/ProtectedLayout.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/pages/admin/components/TopicsTab.tsx(5,24): error TS6133: 'Edit' is declared but its value is never read.
+src/pages/admin/Evaluations.tsx(3,16): error TS6133: 'CardContent' is declared but its value is never read.
+src/pages/admin/Evaluations.tsx(3,29): error TS6133: 'CardHeader' is declared but its value is never read.
+src/pages/admin/Evaluations.tsx(3,41): error TS6133: 'CardTitle' is declared but its value is never read.
+src/pages/admin/Evaluations.tsx(6,21): error TS6133: 'Edit' is declared but its value is never read.
+src/pages/evaluator/AssignmentList.tsx(3,16): error TS6133: 'CardContent' is declared but its value is never read.
+src/pages/evaluator/AssignmentList.tsx(4,1): error TS6133: 'Badge' is declared but its value is never read.
+src/pages/home/Home.tsx(4,29): error TS6133: 'CardHeader' is declared but its value is never read.
+src/pages/home/Home.tsx(4,41): error TS6133: 'CardTitle' is declared but its value is never read.
+src/pages/home/Home.tsx(146,22): error TS2304: Cannot find name 'Award'.
+vite.config.ts(2,19): error TS2307: Cannot find module '@vitejs/plugin-react' or its corresponding type declarations.

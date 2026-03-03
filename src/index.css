@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --theme-blue: #1e3a8a;
+  /* Blue-900 */
+  --theme-blue-light: #3b82f6;
+  /* Blue-500 */
+  --theme-red: #b91c1c;
+  /* Red-700 */
+  --theme-red-light: #ef4444;
+  /* Red-500 */
+  --theme-bg: #f8fafc;
+  /* Slate-50 */
+  --theme-text: #1e293b;
+  /* Slate-800 */
+}
+
+@theme {
+  --color-primary-dark: var(--theme-blue);
+  --color-primary: var(--theme-blue-light);
+  --color-danger-dark: var(--theme-red);
+  --color-danger: var(--theme-red-light);
+  --color-background: var(--theme-bg);
+  --color-foreground: var(--theme-text);
+}
+
+body {
+  font-family: 'Google Sans', sans-serif;
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
